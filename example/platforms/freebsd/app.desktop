@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=path_provider_example
+Icon=path_provider_example
+Exec=path_provider_example
+Terminal=false
+Categories=Utility;
