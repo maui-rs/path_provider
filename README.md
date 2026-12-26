@@ -2,7 +2,7 @@
 
 English · [简体中文](https://github.com/maui-rs/path_provider/blob/main/README-ZH.md)
 
-Find application and user directories in [MAUI](https://maui.rs). Choose a location by purpose and let the platform supply its path.
+Find application and user directories. Choose a location by purpose and let the platform supply its path.
 
 ## Getting started
 

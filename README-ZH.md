@@ -2,7 +2,7 @@
 
 [English](https://github.com/maui-rs/path_provider/blob/main/README.md) · 简体中文
 
-在 [MAUI](https://maui.rs) 中按用途获取应用目录和用户目录。
+按用途获取应用目录和用户目录。
 
 ## 开始使用
 

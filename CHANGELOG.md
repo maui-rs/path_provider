@@ -1,3 +1,7 @@
+## 1.0.1
+
+- Cancel pending directory lookups on unload and preserve platform errors on failure.
+
 ## 1.0.0
 
 - Added document, support, cache, temporary and download directories.
